@@ -5,7 +5,7 @@
     "email": "wuxiao@example.com"
   },
   "metadata": {
-    "description": "AI助理铁律规范插件 - 实时监控行为规范，每次交互自动执行监督",
+    "description": "AI助理铁律规范插件 - 实时监控行为规范",
     "version": "1.0.0"
   },
   "plugins": [
