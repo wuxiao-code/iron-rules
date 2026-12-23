@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "AI助理铁律规范插件 - 实时监控行为规范",
-    "version": "1.0.0"
+    "version": "1.4.0"
   },
   "plugins": [
     {
@@ -16,7 +16,7 @@
         "url": "https://github.com/wuxiao-code/iron-rules.git"
       },
       "description": "AI助理铁律规范：需求确认→进度通报→执行纪律→交付验证 + 五顾问协作模式，实时监控每次交互",
-      "version": "1.0.0",
+      "version": "1.4.0",
       "strict": true
     }
   ]
